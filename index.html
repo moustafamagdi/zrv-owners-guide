@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دليل ملاك هوندا ZR-V — نموذج أولي</title>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;margin:0;background:#f4f6f8;color:#17212b}
+header{background:#0b2a4a;color:#fff;padding:28px 20px}header h1{margin:0 0 8px;font-size:28px}header p{margin:0;opacity:.88;line-height:1.7}
+main{max-width:920px;margin:auto;padding:20px}.note{background:#fff7e0;border:1px solid #ecd27a;border-radius:14px;padding:14px 16px;line-height:1.8}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}input,select,textarea{width:100%;box-sizing:border-box;padding:12px;border:1px solid #ccd5dd;border-radius:12px;font:inherit;background:#fff}
+.controls input{flex:2;min-width:220px}.controls select{flex:1;min-width:160px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.card{background:#fff;border-radius:16px;padding:18px;box-shadow:0 2px 10px #0001}
+.tag{display:inline-block;background:#e8f1fb;color:#0b4f8a;border-radius:999px;padding:3px 10px;font-size:13px}.card h3{margin:12px 0 8px}.card p{line-height:1.8;color:#43515e}.meta{font-size:13px;color:#7a8794}
+section{background:#fff;border-radius:16px;padding:20px;margin-top:22px;box-shadow:0 2px 10px #0001}label{display:block;margin:14px 0 6px;font-weight:600}
+button{background:#0b6bcb;color:#fff;border:0;border-radius:12px;padding:12px 20px;font:inherit;cursor:pointer;margin-top:16px}button:active{transform:scale(.99)}
+#out{white-space:pre-wrap;background:#f4f6f8;border-radius:12px;padding:14px;line-height:1.8;display:none;margin-top:14px}
+footer{text-align:center;color:#7a8794;padding:24px;font-size:13px;line-height:1.8}
+</style></head><body>
+<header><h1>🚗 دليل ملاك هوندا ZR-V</h1><p>خبرات الملاك مرتبة وقابلة للبحث — مشاكل وحلول، صيانة، قطع غيار وترشيحات، من غير أسماء كاملة ولا أرقام تليفونات.</p></header>
+<main>
+<div class="note"><b>ده نموذج أولي للشكل بس.</b> البطاقات اللي تحت أمثلة توضيحية لطريقة العرض، مش تجارب منقولة من الجروب. المحتوى الحقيقي ييجي من نقاشات الجروب نفسها بعد موافقة الأدمن، ويتحدث كل فترة زمنية بملخص اللي حصل.</div>
+<div class="controls"><input id="q" type="search" placeholder="دوّر: صيانة، بطارية، كاوتش، صوت، استهلاك…">
+<select id="cat"><option value="">كل التصنيفات</option><option>مشاكل وحلول</option><option>صيانة دورية</option><option>قطع غيار وأسعار</option><option>كاوتش وبطارية</option><option>استهلاك البنزين</option><option>إكسسوارات وترشيحات</option><option>الوكيل ومراكز الخدمة</option></select></div>
+<div class="grid" id="cards"></div>
+<section><h2>إزاي الدليل بيتحدث؟</h2><p>النقاشات تفضل في الجروب زي ما هي، والدليل مش بديل عنها. كل فترة زمنية متفق عليها، اللي حصل في الجروب من تجارب وحلول جديدة يتلخص ويتضاف هنا مصنف وقابل للبحث، بعد موافقة الأدمن ومراجعته، ومن غير أسماء كاملة ولا أرقام تليفونات.</p></section>
+</main><footer>أي عضو يقدر يطلب حذف تجربته في أي وقت · النسخة الأولى تتعرض على أدمن الجروب قبل النشر</footer>
+<script>
+const data=[
+["مشاكل وحلول","مثال: عنوان المشكلة","هنا يظهر وصف المشكلة، وسببها، والحل اللي نجح فعلًا، عشان اللي يقابله نفس العرض يوصل للإجابة من غير ما يسأل من الأول.","موديل وسنة · عداد · تاريخ التجربة"],
+["صيانة دورية","مثال: صيانة دورية","بنود الصيانة، الزيوت والفلاتر المستخدمة، والتكلفة، والفرق بين الوكيل وبره.","موديل وسنة · عداد · التكلفة"],
+["قطع غيار وأسعار","مثال: قطعة غيار","اسم القطعة ورقمها لو متاح، أصلية ولا بديل، جبتها منين وبكام.","موديل وسنة · السعر · المصدر"],
+["كاوتش وبطارية","مثال: تغيير كاوتش أو بطارية","المقاس أو المواصفة، النوع المرشح، العمر اللي عاشته، والسعر.","موديل وسنة · عداد · السعر"],
+["استهلاك البنزين","مثال: استهلاك فعلي","الاستهلاك داخل المدينة وعلى الطريق، ونوع البنزين، وظروف القيادة.","موديل وسنة · كم/لتر"],
+["إكسسوارات وترشيحات","مثال: إكسسوار مجرّب","إيه اللي ركّبته، نفعه إيه، عيوبه، وسعره ومكانه.","موديل وسنة · السعر"],
+["الوكيل ومراكز الخدمة","مثال: تجربة مركز خدمة","جودة الشغل، الوقت، التكلفة، وهل ترشحه ولا لأ وليه.","المدينة · تاريخ التجربة"]];
+const cards=document.getElementById('cards');
+function render(){const q=document.getElementById('q').value.trim(),c=document.getElementById('cat').value;
+cards.innerHTML=data.filter(d=>(!c||d[0]===c)&&(!q||d.join(' ').includes(q)))
+.map(d=>`<article class="card"><span class="tag">${d[0]}</span><h3>${d[1]}</h3><p>${d[2]}</p><div class="meta">${d[3]}</div></article>`).join('')||'<p>مفيش نتائج مطابقة.</p>'}
+document.getElementById('q').oninput=render;document.getElementById('cat').onchange=render;render();
+</script></body></html>
